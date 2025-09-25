@@ -1,0 +1,11 @@
+C:\Users\Vitor Gomes\Documents\heimdallwebapi\TagRfidService\TagRfidModel\bin\Debug\net9.0\TagRfidModel.deps.json
+C:\Users\Vitor Gomes\Documents\heimdallwebapi\TagRfidService\TagRfidModel\bin\Debug\net9.0\TagRfidModel.dll
+C:\Users\Vitor Gomes\Documents\heimdallwebapi\TagRfidService\TagRfidModel\bin\Debug\net9.0\TagRfidModel.pdb
+C:\Users\Vitor Gomes\Documents\heimdallwebapi\TagRfidService\TagRfidModel\obj\Debug\net9.0\TagRfidModel.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Vitor Gomes\Documents\heimdallwebapi\TagRfidService\TagRfidModel\obj\Debug\net9.0\TagRfidModel.AssemblyInfoInputs.cache
+C:\Users\Vitor Gomes\Documents\heimdallwebapi\TagRfidService\TagRfidModel\obj\Debug\net9.0\TagRfidModel.AssemblyInfo.cs
+C:\Users\Vitor Gomes\Documents\heimdallwebapi\TagRfidService\TagRfidModel\obj\Debug\net9.0\TagRfidModel.csproj.CoreCompileInputs.cache
+C:\Users\Vitor Gomes\Documents\heimdallwebapi\TagRfidService\TagRfidModel\obj\Debug\net9.0\TagRfidModel.dll
+C:\Users\Vitor Gomes\Documents\heimdallwebapi\TagRfidService\TagRfidModel\obj\Debug\net9.0\refint\TagRfidModel.dll
+C:\Users\Vitor Gomes\Documents\heimdallwebapi\TagRfidService\TagRfidModel\obj\Debug\net9.0\TagRfidModel.pdb
+C:\Users\Vitor Gomes\Documents\heimdallwebapi\TagRfidService\TagRfidModel\obj\Debug\net9.0\ref\TagRfidModel.dll

@@ -1,0 +1,17 @@
+C:\Users\Vitor Gomes\Documents\heimdallwebapi\TagRfidService\TagRfidBusiness\obj\Debug\net9.0\TagRfidBusiness.csproj.AssemblyReference.cache
+C:\Users\Vitor Gomes\Documents\heimdallwebapi\TagRfidService\TagRfidBusiness\obj\Debug\net9.0\TagRfidBusiness.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Vitor Gomes\Documents\heimdallwebapi\TagRfidService\TagRfidBusiness\obj\Debug\net9.0\TagRfidBusiness.AssemblyInfoInputs.cache
+C:\Users\Vitor Gomes\Documents\heimdallwebapi\TagRfidService\TagRfidBusiness\obj\Debug\net9.0\TagRfidBusiness.AssemblyInfo.cs
+C:\Users\Vitor Gomes\Documents\heimdallwebapi\TagRfidService\TagRfidBusiness\obj\Debug\net9.0\TagRfidBusiness.csproj.CoreCompileInputs.cache
+C:\Users\Vitor Gomes\Documents\heimdallwebapi\TagRfidService\TagRfidBusiness\bin\Debug\net9.0\TagRfidBusiness.deps.json
+C:\Users\Vitor Gomes\Documents\heimdallwebapi\TagRfidService\TagRfidBusiness\bin\Debug\net9.0\TagRfidBusiness.dll
+C:\Users\Vitor Gomes\Documents\heimdallwebapi\TagRfidService\TagRfidBusiness\bin\Debug\net9.0\TagRfidBusiness.pdb
+C:\Users\Vitor Gomes\Documents\heimdallwebapi\TagRfidService\TagRfidBusiness\bin\Debug\net9.0\TagRfidData.dll
+C:\Users\Vitor Gomes\Documents\heimdallwebapi\TagRfidService\TagRfidBusiness\bin\Debug\net9.0\TagRfidModel.dll
+C:\Users\Vitor Gomes\Documents\heimdallwebapi\TagRfidService\TagRfidBusiness\bin\Debug\net9.0\TagRfidData.pdb
+C:\Users\Vitor Gomes\Documents\heimdallwebapi\TagRfidService\TagRfidBusiness\bin\Debug\net9.0\TagRfidModel.pdb
+C:\Users\Vitor Gomes\Documents\heimdallwebapi\TagRfidService\TagRfidBusiness\obj\Debug\net9.0\TagRfidB.A54F8AEB.Up2Date
+C:\Users\Vitor Gomes\Documents\heimdallwebapi\TagRfidService\TagRfidBusiness\obj\Debug\net9.0\TagRfidBusiness.dll
+C:\Users\Vitor Gomes\Documents\heimdallwebapi\TagRfidService\TagRfidBusiness\obj\Debug\net9.0\refint\TagRfidBusiness.dll
+C:\Users\Vitor Gomes\Documents\heimdallwebapi\TagRfidService\TagRfidBusiness\obj\Debug\net9.0\TagRfidBusiness.pdb
+C:\Users\Vitor Gomes\Documents\heimdallwebapi\TagRfidService\TagRfidBusiness\obj\Debug\net9.0\ref\TagRfidBusiness.dll
